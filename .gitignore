@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tauri
+src-tauri/target
+
+# Build outputs
+dist
+dist-ssr
+
+# Temporary files
+*.bat
+*.ps1
+medical-logo.png
+create-icon.ps1
+convert-logo-to-ico.ps1
+convert-logo.ps1
+fix-shortcut.ps1
+create-shortcut.ps1
+create-desktop-shortcut.ps1
+HOW_TO_RUN.md
+START_APP.bat

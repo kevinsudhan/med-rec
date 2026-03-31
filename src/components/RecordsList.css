@@ -1,0 +1,163 @@
+.records-section {
+  margin-bottom: 32px;
+}
+
+.records-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.records-table-container {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.records-table thead {
+  background: var(--secondary-blue);
+}
+
+.records-table th {
+  padding: 16px 12px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--border);
+}
+
+.records-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.records-table tbody tr:hover {
+  background: var(--secondary-blue);
+}
+
+.records-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn, .delete-btn, .save-btn, .cancel-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.edit-btn {
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.edit-btn:hover {
+  background: var(--primary-blue-dark);
+}
+
+.delete-btn {
+  background: var(--danger);
+  color: var(--white);
+}
+
+.delete-btn:hover {
+  background: #C0392B;
+}
+
+.save-btn {
+  background: var(--success);
+  color: var(--white);
+}
+
+.save-btn:hover {
+  background: #229954;
+}
+
+.cancel-btn {
+  background: var(--text-secondary);
+  color: var(--white);
+}
+
+.cancel-btn:hover {
+  background: #5D6D7E;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.edit-input:focus {
+  border-color: var(--primary-blue);
+  outline: none;
+}
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  .print-only {
+    display: block;
+  }
+
+  .print-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #000;
+  }
+
+  .print-header h1 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #000;
+  }
+
+  .print-header p {
+    font-size: 14px;
+    margin: 4px 0;
+    color: #000;
+  }
+
+  .print-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-top: 20px;
+  }
+
+  .print-table th,
+  .print-table td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+  }
+
+  .print-table th {
+    background: #f0f0f0;
+    font-weight: bold;
+  }
+
+  .print-table tr:nth-child(even) {
+    background: #f9f9f9;
+  }
+}
